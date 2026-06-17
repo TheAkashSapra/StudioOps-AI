@@ -1,5 +1,9 @@
 StudioOps AI
 Memory-Driven Operations Agent
+26.6.2 [first version]
+
+<img width="1918" height="802" alt="Screenshot 2026-06-17 175509" src="https://github.com/user-attachments/assets/5ca5e8af-d35d-4e4a-8881-77315eb1cacf" />
+
 Overview / Description StudioOps AI is an advanced, memory-driven operations management assistant. It acts as a hyper-intelligent organizational brain that securely tracks workflows, manages vendor relationships, records standard operating procedures (SOPs), and analyzes operational bottlenecks using long-term JSON memory.
 
 Features
